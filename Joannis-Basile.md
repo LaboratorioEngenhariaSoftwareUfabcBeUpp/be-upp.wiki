@@ -4,4 +4,7 @@ Sprint 0
 * Procurei tutoriais sobre as tecnologias para a galera
 * Montagem de mock JSON de template de formulário de questões dinâmicas
 * Enunciação de tarefas macros do projeto
-* 
+* Estruturação do docker do banco de dados de dev
+* Estruturação do docker do mongoexpress
+* Development a base do backend (Hello word)
+* Escrevi um tutorial no read-me sobre como rodar o docker e a base do projeto
