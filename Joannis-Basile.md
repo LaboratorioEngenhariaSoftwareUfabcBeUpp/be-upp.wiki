@@ -1,4 +1,4 @@
-Sprint 0
+Ciclo 0
 * Reunião com o cliente e com a usp para entender como a UFABC se encaixaria no projeto
 * Reunião com decisões de projeto e estratégias
 * Procurei tutoriais sobre as tecnologias para a galera
@@ -8,3 +8,9 @@ Sprint 0
 * Estruturação do docker do mongoexpress
 * Development a base do backend (Hello word)
 * Escrevi um tutorial no read-me sobre como rodar o docker e a base do projeto
+
+Ciclo 1
+* Mob para definição e arquitetura geral do projeto
+* Mob para explicação e estrutura do backend
+
+Ciclo 2
