@@ -1,4 +1,4 @@
-## Sprint 1
+## Ciclo/Sprint 1
 
 * Reuniões sobre o projeto, ferramentas utilizadas, e metas
 * Familiarização com as ferramentas que serão utilizadas (Discord, GitHub, Notion)
