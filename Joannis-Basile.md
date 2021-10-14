@@ -12,5 +12,9 @@ Ciclo 0
 Ciclo 1
 * Mob para definição e arquitetura geral do projeto
 * Mob para explicação e estrutura do backend
+* Pair para contrução de rotas
+* Pair para construção de api de get template último
+* Pair para construção de get template by id
+* Inserção do cors
 
 Ciclo 2
