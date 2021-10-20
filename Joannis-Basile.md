@@ -16,5 +16,7 @@ Ciclo 1
 * Pair para construção de api de get template último
 * Pair para construção de get template by id
 * Inserção do cors
+* Reunião com josé(cliente)
+* Pesquisa de infra junto com o josé(cliente)
 
 Ciclo 2
