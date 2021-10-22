@@ -17,3 +17,6 @@
 - **18/10 21:00 - 23:00** [MCZA010-13] Laboratório de Engenharia de Software - Docker
 - **19/10 19:00 - 21:30** Solo Programming - [Adição de válida básica de texto](https://github.com/BE-UPP/be-upp-frontend/commit/c7af9c6b27a57d697cf932f20d649e1c359bca91)
 - **20/10 19:00 - 21:30** Pair Programming (c/ [Malcolm](https://github.com/Risadeiro)) [Adição de validação de questões dependentes de outras](https://github.com/BE-UPP/be-upp-frontend/commit/81aa3e7ad462967baed907d0c8ba81cc9618d1c5)
+- Encontros rápidos e informais (IME + UFABC) durante a semana para sincronizar mudanças no frontend. Entre as mudanças, estão:
+  - adição de campos para validação de texto, e de dependência entre questões (Malcolm e Igor)
+  - integração do projeto com docker (pessoal do IME)
