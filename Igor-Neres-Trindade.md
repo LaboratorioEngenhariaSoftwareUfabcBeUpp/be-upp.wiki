@@ -10,3 +10,10 @@
 - **11/10 19:30 - 21:00** Mob Frontend (IME + UFABC) ABC para definir a estruturação das questões, disponível no [Google Colab](https://colab.research.google.com/drive/1pnHDFVY9UxiAQqKnFCHHRLU4QmH14fwA?usp=sharing). Foi definida a estrutura do payload para armazenar as questões paginadas, e as respostas
 - **12/10 19:00 - 21:00** Solo Programming - [Adaptação do Frontend para exibir as questões de acordo com o template definido no dia 11/10](https://github.com/BE-UPP/be-upp-frontend/commit/c0d31c36f02f833ae5f2ee113481a43f683d7bc2)
 - **14/10 19:00 - 23:00** Pair Programming (c/ [William Hiroshi](https://github.com/willhiroshi)) - [Persistência dos dados de acordo com o template definido no dia 11/10](https://github.com/BE-UPP/be-upp-frontend/commit/0476983e61ae19825170628dd295162763f1aec6)
+- [Pull request das mudanças revisado e aceito](https://github.com/BE-UPP/be-upp-frontend/pull/3)
+### Ciclo 2
+
+#### Semana 6 (16/10 a 22/10)
+- **18/10 21:00 - 23:00** [MCZA010-13] Laboratório de Engenharia de Software - Docker
+- **19/10 19:00 - 21:30** Solo Programming - [Adição de válida básica de texto](https://github.com/BE-UPP/be-upp-frontend/commit/c7af9c6b27a57d697cf932f20d649e1c359bca91)
+- **20/10 19:00 - 21:30** Pair Programming (c/ [Malcolm](https://github.com/Risadeiro)) [Adição de validação de questões dependentes de outras](https://github.com/BE-UPP/be-upp-frontend/commit/81aa3e7ad462967baed907d0c8ba81cc9618d1c5)
