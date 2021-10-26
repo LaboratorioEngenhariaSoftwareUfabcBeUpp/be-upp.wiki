@@ -20,3 +20,6 @@
 - Mantivemos comunicação assíncrona para combinar horário para próxima reunião geral, de maneira a definir melhor os processos. Tivemos, também, encontros rápidos e informais (IME + UFABC) durante a semana para sincronizar mudanças no frontend.  Entre as mudanças, estão:
   - adição de campos para validação de texto, e de dependência entre questões (Malcolm e Igor)
   - integração do projeto com docker (pessoal do IME)
+
+#### Semana 7 (25/10 a 30/10)
+- **25/10 21:00 - 23:00** [MCZA010-13] Laboratório de Engenharia de Software - XP e Retro
