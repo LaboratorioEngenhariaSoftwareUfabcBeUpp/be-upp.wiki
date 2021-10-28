@@ -15,8 +15,13 @@ Ciclo 1
 * Pair para contrução de rotas
 * Pair para construção de api de get template último
 * Pair para construção de get template by id
+
+
+Ciclo 2
 * Inserção do cors
 * Reunião com josé(cliente)
 * Pesquisa de infra junto com o josé(cliente)
+* Contratação do servidor de hospedagem
+* Retrospective 26/10 
+* Reunião cliente geral de alinhamento
 
-Ciclo 2
