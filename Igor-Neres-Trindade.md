@@ -24,5 +24,5 @@
 #### Semana 7 (25/10 a 30/10)
 - **25/10 21:00 - 23:00** [MCZA010-13] Laboratório de Engenharia de Software - XP e Retro
 - **26/10 19:00 - 20:30** [Retrospectiva do Ciclo 1](https://metroretro.io/board/LB24FGZ5A2LX)
-- **27/10 19:00 - 20:00** Reunião com o cliente
+- **27/10 19:00 - 20:30** Reunião com o cliente
 
