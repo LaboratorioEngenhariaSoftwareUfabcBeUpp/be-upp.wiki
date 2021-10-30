@@ -26,4 +26,5 @@
 - **26/10 19:00 - 20:30** [Retrospectiva do Ciclo 1](https://metroretro.io/board/LB24FGZ5A2LX)
 - **27/10 19:00 - 20:30** Reunião com o cliente
 - **29/10 19:00 - 21:00** [Reunião para definir Backlog e Planejamento para o Ciclo 3](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing)
+- [Pull request](https://github.com/BE-UPP/be-upp-frontend/pull/4) aberto, revisado e aceito para adicionar componentes de validação
 
