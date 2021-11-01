@@ -7,7 +7,6 @@
 * Desenvolvimento - pareamento com Leonardo para tarefa "Criar Dockerfile ambiente dev/prod backend"
 
 ## Ciclo 1
-
 * Reunião - apresentação do projeto, ferramentas utilizadas, e metas
 * Estudo - familiarização com as ferramentas que serão utilizadas (Discord, GitHub, Notion)
 * Desenvolvimento - pareamento com Joannis e Leonardo para tarefa "Criar API Get Template"
