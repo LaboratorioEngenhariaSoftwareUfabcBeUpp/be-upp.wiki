@@ -8,6 +8,6 @@
 
 ## Ciclo 1
 * Reunião - apresentação do projeto, ferramentas utilizadas, e metas
-* Estudo - familiarização com as ferramentas que serão utilizadas (Discord, GitHub, Notion)
+* Desenvolvimento - clone do projeto, criação do ambiente de desenvolvimento e testes. 
 * Desenvolvimento - pareamento com Joannis e Leonardo para tarefa "Criar API Get Template"
 * Desenvolvimento - pareamento com Leonardo para tarefa "Parametrizar Acesso ao BD"
