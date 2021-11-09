@@ -30,9 +30,12 @@
 
 ### Ciclo 3
 
-#### Semana 8 (01/11 a 12/11)
+#### Semana 8 (01/11 a 05/11)
 - **01/11 19:00 - 21:00** Pair Programming (c/ [William Hiroshi](https://github.com/willhiroshi)) para aplicar práticas de padronização de código
 - **01/11 22:20 - 23:50** Solo Programming para refatorar código com sugestões de mudanças dos linters/formatadores adicionados
 - [Pull request - Formatação e Padronização de código](https://github.com/BE-UPP/be-upp-frontend/pull/5)
 - **03/11 19:00 - 20:20** Reunião UFABC + IME + Clientes no Discord
 - **05/11 18:00 - 19:30** Reunião UFABC + IME Frontend para Planning (continuação da reunião do dia 29/10)
+
+#### Semana 8 (08/11 a 12/11)
+- **09/11 19:00 - 20:30** Aula "Show me the code" de maneira assíncrona
