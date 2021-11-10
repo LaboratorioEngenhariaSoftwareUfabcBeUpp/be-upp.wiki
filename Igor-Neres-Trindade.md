@@ -39,3 +39,5 @@
 
 #### Semana 8 (08/11 a 12/11)
 - **09/11 19:00 - 20:30** Aula "Show me the code" de maneira assíncrona
+- **09/10 21:00 - 21:30** Mob com William Hiroshi para discutir sobre Rebase e Merge
+- **09/10 21:30 - 23:30** Solo Programming - Mensagem de erro aparece para usuário durante preenchimento de TextField
