@@ -37,10 +37,16 @@
 - **03/11 19:00 - 20:20** Reunião UFABC + IME + Clientes no Discord
 - **05/11 18:00 - 19:30** Reunião UFABC + IME Frontend para Planning (continuação da reunião do dia 29/10)
 
-#### Semana 8 (08/11 a 12/11)
+#### Semana 9 (08/11 a 12/11)
 - **09/11 19:00 - 20:30** Aula "Show me the code" de maneira assíncrona
 - **09/10 21:00 - 21:30** Mob com [William Hiroshi](https://github.com/willhiroshi) para discutir sobre Rebase e Merge
 - **09/10 21:30 - 23:30** Solo Programming - [Mensagem de erro aparece para usuário durante preenchimento de TextField](https://github.com/BE-UPP/be-upp-frontend/commit/81ba89cd95370c611a9f603710bba5603c55d3d4)
 - **10/10 20:40 - 21:30** Mob com [Eduardo](https://github.com/edufiedler) e [Davi](https://github.com/davimp), do IME, para transferência de conhecimento do que já foi feito em validação
 - **10/10 21:50 - 00:30** Solo Programming - [Maior consistência na validação e memorização de estado de erro dos elementos do formulário](https://github.com/BE-UPP/be-upp-frontend/commit/fa4957a3fc2359a91090334013056c7f4e18ce9f)
 - **12/10 19:00 - 20:00** [Retrospectiva do Ciclo 3](https://metroretro.io/board/LBRT7APA6W38)
+
+### Ciclo 4
+
+#### Semana 10 (15/11 a 19/11)
+- **15/11 19:00 - 21:00** Transferência de conhecimento com o pessoal do IME, sobre Git Merge e Rebase, para melhorar o histórico da branch [complete-validation](https://github.com/BE-UPP/be-upp-frontend/commits/complete-validation). Para isso, criamos [complete-validation2](https://github.com/BE-UPP/be-upp-frontend/commits/complete-validation2) usando cherry-pick
+
