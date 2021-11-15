@@ -48,5 +48,11 @@
 ### Ciclo 4
 
 #### Semana 10 (15/11 a 19/11)
-- **15/11 19:00 - 21:00** Transferência de conhecimento com o pessoal do IME, sobre Git Merge e Rebase, para melhorar o histórico da branch [complete-validation](https://github.com/BE-UPP/be-upp-frontend/commits/complete-validation). Para isso, criamos [complete-validation2](https://github.com/BE-UPP/be-upp-frontend/commits/complete-validation2) usando cherry-pick
+- **15/11 19:00 - 20:00** Transferência de conhecimento com o pessoal do IME, sobre Git Merge e Rebase, para melhorar o histórico da branch [complete-validation](https://github.com/BE-UPP/be-upp-frontend/commits/complete-validation). Para isso, criamos [complete-validation2](https://github.com/BE-UPP/be-upp-frontend/commits/complete-validation2) usando cherry-pick
+
+![branch-fix](https://user-images.githubusercontent.com/30785598/141867789-8f3360f6-7114-48ac-a3f3-a7d68c88947a.png)
+
+- **15/11 20:00 - 21:00** Planning para a Sprint 4
+
+
 
