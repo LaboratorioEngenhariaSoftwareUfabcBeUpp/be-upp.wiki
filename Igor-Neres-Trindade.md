@@ -35,7 +35,7 @@
 - **01/11 22:20 - 23:50** Solo Programming para refatorar código com sugestões de mudanças dos linters/formatadores adicionados
 - [Pull request - Formatação e Padronização de código](https://github.com/BE-UPP/be-upp-frontend/pull/5)
 - **03/11 19:00 - 20:20** Reunião UFABC + IME + Clientes no Discord
-- **05/11 18:00 - 19:30** Reunião UFABC + IME Frontend para Planning (continuação da reunião do dia 29/10)
+- **05/11 18:00 - 19:30** Reunião UFABC + IME Frontend para [Planning](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing) (continuação da reunião do dia 29/10)
 
 #### Semana 9 (08/11 a 12/11)
 - **09/11 19:00 - 20:30** Aula "Show me the code" de maneira assíncrona
@@ -52,7 +52,7 @@
 
 ![branch-fix](https://user-images.githubusercontent.com/30785598/141867789-8f3360f6-7114-48ac-a3f3-a7d68c88947a.png)
 
-- **15/11 20:00 - 21:00** Planning para a Sprint 4
+- **15/11 20:00 - 21:00** [Planning para a Sprint 4](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing)
 
 
 
