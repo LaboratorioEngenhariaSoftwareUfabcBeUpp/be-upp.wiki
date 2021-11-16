@@ -52,7 +52,7 @@
 
 ![branch-fix](https://user-images.githubusercontent.com/30785598/141867789-8f3360f6-7114-48ac-a3f3-a7d68c88947a.png)
 
-- **15/11 20:00 - 21:00** [Planning para a Sprint 4](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing)
+- **15/11 20:00 - 21:30** [Planning para a Sprint 4](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing)
 
 
 
