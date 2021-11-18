@@ -18,9 +18,9 @@
 * Pareamento com William Sena para continuar a editar os Dockerfiles
 * Estudo sobre Lint
 * Implementação da configuração do Lint para o backend
-* Realização d
-a resrtospectiva 
+* Realização da retrospectiva 
 
 # Ciclo 4
+
 * Reunião com o grupo todo para decidir e separar novas tarefas
 * Estudo sobre json web token
