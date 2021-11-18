@@ -15,7 +15,7 @@
 # Ciclo 3
 
 * Reunião com o cliente
-* Pareamento com William Sena para continuar a editar os Dockerfiles 
+* Pareamento com William Sena para continuar a editar os Dockerfiles (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/90e8e57c257817083aac18cd8fa24b1d8d7a6cfb) [2](https://github.com/BE-UPP/be-upp-backend/commit/bbfe4a1e202d9d87edaedb7809e5548a04a88705))
 * Estudo sobre Lint
 * Implementação da configuração do Lint para o backend (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/721f2c97d478764dbba6fdec705a0ba3d7386837) [2](https://github.com/BE-UPP/be-upp-backend/commit/a629acf14b0978399a93b46223e392822936dc93) [3](https://github.com/BE-UPP/be-upp-backend/commit/07640e0eec97242893505a19c14010bd41b81ae9)).
 * Realização da retrospectiva 
