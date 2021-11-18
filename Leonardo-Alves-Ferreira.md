@@ -3,7 +3,7 @@
 * Reuniões com o grupo todo para discussão sobre o projeto e definição da arquitetura.
 * Estudo sobre a tecnologia node.js.
 * Mob programming com o grupo todo para definição da arquitetura base a ser utilizada para o backend do projeto.
-* Pareamento com Joannis e William Sena para fazer a parametrização dos dados de acesso ao banco de dados e a API de obter o template do questionário a partir do banco de dados (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/6f349a859c119ea2c68b33cbb0bea4d4b96908e7) [2](https://github.com/BE-UPP/be-upp-backend/commit/5757e1b4be91ef0e9fa8c587ba27b68f82168910) [3](https://github.com/BE-UPP/be-upp-backend/commit/0eb806cdf117e6e1786dbf288a759a5f40440e68) [4](https://github.com/BE-UPP/be-upp-backend/commit/1cad0014d77e7b01be26d123b6814b9da9cfbf13)) [5](https://github.com/BE-UPP/be-upp-backend/commit/418370e3c960f984c09dcb12bdab52258f1f1f4b).
+* Pareamento com Joannis e William Sena para fazer a parametrização dos dados de acesso ao banco de dados e a API de obter o template do questionário a partir do banco de dados (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/6f349a859c119ea2c68b33cbb0bea4d4b96908e7) [2](https://github.com/BE-UPP/be-upp-backend/commit/5757e1b4be91ef0e9fa8c587ba27b68f82168910) [3](https://github.com/BE-UPP/be-upp-backend/commit/0eb806cdf117e6e1786dbf288a759a5f40440e68) [4](https://github.com/BE-UPP/be-upp-backend/commit/1cad0014d77e7b01be26d123b6814b9da9cfbf13) [5](https://github.com/BE-UPP/be-upp-backend/commit/418370e3c960f984c09dcb12bdab52258f1f1f4b)).
 
 # Ciclo 2
 
