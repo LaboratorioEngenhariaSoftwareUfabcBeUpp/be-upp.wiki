@@ -7,7 +7,20 @@
 
 # Ciclo 2
 
-* Realização da restrospectiva.
+* Realização da retrospectiva.
 * Reunião com o cliente.
 * Reunião com o grupo todo para decidir e separar novas tarefas.
 * Pareamento com William Sena para criar Dockerfiles do projeto.
+
+# Ciclo 3
+
+* Reunião com o cliente
+* Pareamento com William Sena para continuar a editar os Dockerfiles
+* Estudo sobre Lint
+* Implementação da configuração do Lint para o backend
+* Realização d
+a resrtospectiva 
+
+# Ciclo 4
+* Reunião com o grupo todo para decidir e separar novas tarefas
+* Estudo sobre json web token
