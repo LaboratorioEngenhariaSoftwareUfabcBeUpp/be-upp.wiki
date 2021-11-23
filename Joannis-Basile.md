@@ -25,3 +25,9 @@ Ciclo 2
 * Retrospective 26/10 
 * Reunião cliente geral de alinhamento
 
+Ciclo 3
+* Configuração base do servidor
+* Micro reunião sobre devops
+* Retrospective (ausente) 
+* Reunião cliente geral de alinhamento
+* Instalação docker e abertura de portas
