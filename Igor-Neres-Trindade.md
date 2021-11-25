@@ -58,7 +58,8 @@
 #### Semana 11 (22/11 a 26/11)
 - **23/11** [Pull Request para validação completa do questionário](https://github.com/BE-UPP/be-upp-frontend/pull/26)
 - **23/11** Pair Programming com [Davi](https://github.com/davimp) para adicionar novos campos nas telas de cadastro. [Pull Request](https://github.com/BE-UPP/be-upp-frontend/pull/27)
-- **24/11** Reuniao UFABC + IME + Clientes
+- **24/11 19:00 - 20:00** Reuniao UFABC + IME + Clientes
+- **25/11 19:00 - 20:00** Mob com Davi
 
 ### Ciclo 5
 
