@@ -59,8 +59,13 @@
 - **23/11** [Pull Request para validação completa do questionário](https://github.com/BE-UPP/be-upp-frontend/pull/26)
 - **23/11** Pair Programming com [Davi](https://github.com/davimp) para adicionar novos campos nas telas de cadastro. [Pull Request](https://github.com/BE-UPP/be-upp-frontend/pull/27)
 - **24/11 19:00 - 20:00** Reuniao UFABC + IME + Clientes
-- **25/11 19:00 - 20:00** Mob com Davi
-
+- **25/11 19:00 - 20:30** Mob com [Davi](https://github.com/davimp) para definir o que falta fazer na parte do processamento. Definimos um Pair Programming no sábado, 27/11, parar resolver as seguintes pendências:
+  - Definir  `var variables = {}`  localmente para cada chamada (hoje ela é estática, e há interferência para várias chamadas),
+  - Salvar respostas ao final do processamento
+  - Podemos usar questionId no processamento? Ou devemos criar um inputName?
+  - Adicionar answerType na resposta do formData pelo frontend
+  - O Checkbox retorna mais de uma resposta? O quão diferente é o processamento dele para os outros tipos? Deixar claro todos os tipos de processamento
+- **26/11 19:00 - 20:00** Retrospectiva
 ### Ciclo 5
 
 #### Semana 12 (29/11 a 03/12)
