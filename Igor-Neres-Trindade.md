@@ -65,7 +65,7 @@
   - Podemos usar questionId no processamento? Ou devemos criar um inputName?
   - Adicionar answerType na resposta do formData pelo frontend
   - O Checkbox retorna mais de uma resposta? O quão diferente é o processamento dele para os outros tipos? Deixar claro todos os tipos de processamento
-- **26/11 19:00 - 20:00** Retrospectiva
+- **26/11 19:00 - 20:30** [Retrospectiva](https://metroretro.io/board/LBZYUMCNECYX)
 ### Ciclo 5
 
 #### Semana 12 (29/11 a 03/12)
