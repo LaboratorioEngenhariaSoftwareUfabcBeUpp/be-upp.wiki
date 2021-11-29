@@ -66,8 +66,11 @@
   - Adicionar answerType na resposta do formData pelo frontend
   - O Checkbox retorna mais de uma resposta? O quão diferente é o processamento dele para os outros tipos? Deixar claro todos os tipos de processamento
 - **26/11 19:00 - 20:30** [Retrospectiva](https://metroretro.io/board/LBZYUMCNECYX)
+- **27/11 14:30 - 16:00** Mob com [Davi](https://github.com/davimp) e [Luciano](https://github.com/LeaoLuciano)
+
 ### Ciclo 5
 
 #### Semana 12 (29/11 a 03/12)
+- **29/11 19:00 - 20:30** [Planning para o Ciclo 5](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing) (continuação da reunião do dia 29/10)
 
 #### Semana 13 (Reposição) (06/12 a 10/12)
