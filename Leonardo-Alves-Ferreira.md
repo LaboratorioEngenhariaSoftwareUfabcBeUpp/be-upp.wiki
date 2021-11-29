@@ -14,13 +14,16 @@
 
 # Ciclo 3
 
-* Reunião com o cliente
-* Pareamento com William Sena para continuar a editar os Dockerfiles (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/90e8e57c257817083aac18cd8fa24b1d8d7a6cfb) [2](https://github.com/BE-UPP/be-upp-backend/commit/bbfe4a1e202d9d87edaedb7809e5548a04a88705))
-* Estudo sobre Lint
+* Reunião com o cliente.
+* Pareamento com William Sena para continuar a editar os Dockerfiles (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/90e8e57c257817083aac18cd8fa24b1d8d7a6cfb) [2](https://github.com/BE-UPP/be-upp-backend/commit/bbfe4a1e202d9d87edaedb7809e5548a04a88705)).
+* Estudo sobre Lint.
 * Implementação da configuração do Lint para o backend (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/721f2c97d478764dbba6fdec705a0ba3d7386837) [2](https://github.com/BE-UPP/be-upp-backend/commit/a629acf14b0978399a93b46223e392822936dc93) [3](https://github.com/BE-UPP/be-upp-backend/commit/07640e0eec97242893505a19c14010bd41b81ae9)).
-* Realização da retrospectiva 
+* Realização da retrospectiva.
 
 # Ciclo 4
 
-* Reunião com o grupo todo para decidir e separar novas tarefas
-* Estudo sobre json web token
+* Reunião com o grupo todo para decidir e separar novas tarefas.
+* Estudo sobre json web token.
+* Reunião com o cliente.
+* Pair programming com o William Sena para criar API de listar consultas do profissional (Commits [1](https://github.com/BE-UPP/be-upp-backend/commit/042950e40e8644b7dd128d5afdd9614c5ccd74f2#diff-25a6634263c1b1f6fc4697a04e2b9904ea4b042a89af59dc93ec1f5d44848a26) [2](https://github.com/BE-UPP/be-upp-backend/commit/967c5572270989a864bbeef6cef2385eb2cd0600#diff-25a6634263c1b1f6fc4697a04e2b9904ea4b042a89af59dc93ec1f5d44848a26) [3](https://github.com/BE-UPP/be-upp-backend/commit/0d03dccbe3ffd695503171739551878bb00d4ac9#diff-25a6634263c1b1f6fc4697a04e2b9904ea4b042a89af59dc93ec1f5d44848a26)).
+* Implementação das funções para criar e verificar tokens de autenticação (Commit [1](https://github.com/BE-UPP/be-upp-backend/commit/3e1da3744a100a051b0b963b89ee0c73b0178b1d)). 
