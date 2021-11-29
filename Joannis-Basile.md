@@ -26,8 +26,16 @@ Ciclo 2
 * Reunião cliente geral de alinhamento
 
 Ciclo 3
+* Planing
 * Configuração base do servidor
 * Micro reunião sobre devops
 * Retrospective (ausente) 
-* Reunião cliente geral de alinhamento
+* Reuniões cliente geral de alinhamento
 * Instalação docker e abertura de portas
+
+Ciclo 4
+* Planing
+* Reuniões cliente geral de alinhamento
+* Instrução azure 
+* começo do devops no azure
+* Retrospective 
