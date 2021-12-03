@@ -71,6 +71,9 @@
 ### Ciclo 5
 
 #### Semana 12 (29/11 a 03/12)
-- **29/11 19:00 - 20:30** [Planning para o Ciclo 5](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing) (continuação da reunião do dia 29/10)
+- **29/11 19:00 - 20:30** [Planning para o Ciclo 5](https://docs.google.com/document/d/1ebAHRvdhfM2FdWc6_OruobDVwH--39bgVRHoGI2aMLI/edit?usp=sharing) 
+- **30/11 19:00 - 21:00** Pair Programming com [Davi](https://github.com/davimp) - Refatorando payload retornado ao submeter formulário
+- **02/12** Code-review de [Pull Request - Implementação de testes da validação](https://github.com/BE-UPP/be-upp-frontend/pull/34). Aceitei o Pull request após fazer um pequeno amend rodando `npm run format` para padronizar código
+- **02/12 20::00 - 21:30** Pair Programming com [Davi](https://github.com/davimp) - [Continuação + [Pull Request](https://github.com/BE-UPP/be-upp-frontend/pull/35)] Refatorando payload retornado ao submeter formulário
 
 #### Semana 13 (Reposição) (06/12 a 10/12)
