@@ -33,3 +33,5 @@
 - Desenvolvimento - clone do projeto, criação do ambiente de desenvolvimento e testes. 
 - Desenvolvimento - pareamento com Joannis e Leonardo para tarefa "Criar API Get Template"
 - Desenvolvimento - pareamento com Leonardo para tarefa "Parametrizar Acesso ao BD"
+  - issue: -//-
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/1
