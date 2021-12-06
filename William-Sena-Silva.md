@@ -1,14 +1,24 @@
 ## Ciclo 4
-* Reunião - retrospectiva Ciclo 3
-* Reunião - planejamento Ciclo 4
+- Reunião - retrospectiva Ciclo 3
+- Reunião - planejamento Ciclo 4
+- Desenvolvimento - pareamento com Leonardo para tarefa "Listar consultas de um determinado profissional"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/18
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/39
 
 ## Ciclo 3
-* Reunião - cliente
-* Reunião - retrospectiva Ciclo 2
-* Reunião - planejamento Ciclo 3 (backend)
-* Desenvolvimento - pareamento com Leonardo para tarefa "Criar script que sobe os bancos de dados numa maquina com docker"
-* Desenvolvimento - tarefa "Integração com Google Calendar"
-* Desenvolvimento - tarefa "Criar serviço para envio de e-mails"
+- Reunião - cliente
+- Reunião - retrospectiva Ciclo 2
+- Reunião - planejamento Ciclo 3 (backend)
+- Desenvolvimento - pareamento com Leonardo para tarefa "Criar script que sobe os bancos de dados numa maquina com docker"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/12
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/22
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/23
+- Desenvolvimento - tarefa "Integração com Google Calendar"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/17
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/20
+- Desenvolvimento - tarefa "Criar serviço para envio de e-mails"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/16
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/19 
 
 ## Ciclo 2
 * Reunião - restrospectiva Ciclo 1
