@@ -4,6 +4,9 @@
 - Desenvolvimento - pareamento com Leonardo para tarefa "Listar consultas de um determinado profissional"
   - issue: https://github.com/BE-UPP/be-upp-backend/issues/18
     - pull request: https://github.com/BE-UPP/be-upp-backend/pull/39
+- Desenvolvimento - tarefa "Documentar APIs existentes"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/30
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/31
 
 ## Ciclo 3
 - Reunião - cliente
@@ -25,13 +28,21 @@
 - Reunião - planejamento Ciclo 2
 - Reunião - apresentação do cliente
 - Desenvolvimento - pareamento com Leonardo para tarefa "Criar Dockerfiles mongo"
+  - issue: ---
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/6
 - Desenvolvimento - pareamento com Leonardo para tarefa "Criar Dockerfiles mongo-express"
+  - issue: ---
+    - pull request: https://github.com/BE-UPP/be-upp-backend/pull/7
 - Desenvolvimento - pareamento com Leonardo para tarefa "Criar Dockerfile ambiente dev/prod backend"
+  - issue: ---
+    pull request: https://github.com/BE-UPP/be-upp-backend/pull/8
 
 ## Ciclo 1
 - Reunião - apresentação do projeto, ferramentas utilizadas, e metas
 - Desenvolvimento - clone do projeto, criação do ambiente de desenvolvimento e testes. 
 - Desenvolvimento - pareamento com Joannis e Leonardo para tarefa "Criar API Get Template"
+  - issue: ---
+    pull request: https://github.com/BE-UPP/be-upp-backend/pull/4
 - Desenvolvimento - pareamento com Leonardo para tarefa "Parametrizar Acesso ao BD"
-  - issue: -//-
+  - issue: ---
     - pull request: https://github.com/BE-UPP/be-upp-backend/pull/1
