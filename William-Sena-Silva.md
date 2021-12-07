@@ -1,6 +1,12 @@
 ## Ciclo 5
 - Reunião - retrospectiva Ciclo 4
 - Reunião - planejamento Ciclo 5
+- Desenvolvimento - pareamento com Willian Hiroshi e Marcos Siolin para tarefa "Persistência de sessão após login"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/45
+  - pull request: https://github.com/BE-UPP/be-upp-backend/pull/59
+- Desenvolvimento - pareamento com Leonardo para tarefa "Restringir acesso apis"
+  - issue: https://github.com/BE-UPP/be-upp-backend/issues/21
+  - pull request: https://github.com/BE-UPP/be-upp-backend/pull/57
 
 ## Ciclo 4
 - Reunião - retrospectiva Ciclo 3
